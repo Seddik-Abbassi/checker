@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: checker
+  datasource:
+    url: jdbc:postgresql://localhost:5432/checker
+    username: checker
+    password: checker
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
