@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(jar tf:*)",
+      "Bash(unzip -l ~/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/4.0.5/spring-boot-autoconfigure-4.0.5.jar)",
+      "Bash(python3 -c ':*)",
+      "Bash(python -c ':*)",
+      "Bash(cd /tmp)",
+      "Bash(cp ~/.m2/repository/org/springframework/boot/spring-boot-sql/4.0.5/spring-boot-sql-4.0.5.jar .)",
+      "Bash(unzip -l spring-boot-sql-4.0.5.jar)",
+      "Bash(mvn dependency:get -Dartifact=org.springframework.boot:spring-boot-flyway:4.0.5)"
+    ]
+  }
+}

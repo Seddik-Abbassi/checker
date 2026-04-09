@@ -7,6 +7,8 @@ import lombok.NoArgsConstructor;
 import java.time.Instant;
 import java.util.UUID;
 
+import org.hibernate.annotations.CreationTimestamp;
+
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.EnumType;
@@ -31,7 +33,8 @@ public class Provider {
     @Column(unique = true, nullable = false)
     private String email;
 
-    private String passwordHash;
+    @Column(name = "password_hash")
+    private String password;
 
     @Enumerated(EnumType.STRING)
     private Role role = Role.PROVIDER;
@@ -39,6 +42,7 @@ public class Provider {
     @Enumerated(EnumType.STRING)
     private Status status = Status.PENDING_CHECK;
 
+    @CreationTimestamp
     private Instant createdAt;
 
     @OneToOne(mappedBy = "provider")

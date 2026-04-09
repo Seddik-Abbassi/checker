@@ -1,3 +1,7 @@
+jwt:
+  secret: p5ZaQ5IoSITJYyPUULXSi8YZiJMRSg9H5sCGue4m4otY7/rNqqGEY4FYZvGJpgtz
+  expiration-ms: 86400000 
+
 spring:
   application:
     name: checker

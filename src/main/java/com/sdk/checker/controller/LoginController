@@ -1,0 +1,14 @@
+package com.sdk.checker.controller;
+
+@RestController
+@RequestMapping("/api/auth/login")
+@RequiredArgsConstructor
+public class LoginController {
+
+    @PostMapping
+    public ResponseEntity<String> login(@RequestBody LoginRequest loginRequest) {
+        // Implement login logic here (e.g., authenticate user, generate JWT token, etc.)
+        return ResponseEntity.ok("Login successful");
+    }
+
+}

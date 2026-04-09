@@ -13,6 +13,7 @@ import jakarta.persistence.Enumerated;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
+import jakarta.persistence.JoinColumn;
 import jakarta.persistence.OneToOne;
 
 @Entity
@@ -26,6 +27,7 @@ public class BackgroundCheck {
     private UUID id;
 
     @OneToOne
+    @JoinColumn(name = "provider_id", nullable = false)
     private Provider provider;
 
     private String checkrCandidateId;
